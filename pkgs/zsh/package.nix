@@ -14,6 +14,7 @@
       add = "git add .";
       amend = "git commit --amend --no-edit";
       pushf = "git push -f";
+      zed = "zeditor";
     };
 
     ohMyZsh = {
