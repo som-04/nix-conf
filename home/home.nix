@@ -11,6 +11,7 @@
     ../pkgs/git/package.nix
      ../pkgs/ghostty/package.nix
      ../pkgs/opencode/package.nix
+     ../pkgs/vesktop/package.nix
   ];
 
   home.packages = with pkgs; [
